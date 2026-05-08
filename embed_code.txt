@@ -1,0 +1,8 @@
+Video URL:
+https://monster277g.github.io/player/?list=https://raw.githubusercontent.com/monster277g/c8e27caa28d6baa5/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://monster277g.github.io/player/?list=https://raw.githubusercontent.com/monster277g/c8e27caa28d6baa5/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Visit - RareToonsIndia for More Animes In Hindi!): https://user-images.dizzyhost.tech/subtitles/5c1bc3c1f2ff5d744eed526bc90f4f52.ass
